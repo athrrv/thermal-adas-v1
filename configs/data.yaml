@@ -1,0 +1,10 @@
+# Edit these paths to your dataset
+train: D:\Projects\yolo-adas\dataset\images\train
+val: D:\Projects\yolo-adas\dataset\images\val
+# test: D:\Projects\yolo-adas\dataset\images\test  # optional
+
+# Number of classes
+nc: 10
+
+# Class names
+names: [person, bicycle, car, motorcycle, bus, train, truck, boat, traffic light, stop sign]
